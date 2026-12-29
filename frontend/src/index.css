@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Montserrat', sans-serif;
+   color: #2B1B12;
+  background-color: #ffffff;
+}
