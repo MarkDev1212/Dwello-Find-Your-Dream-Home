@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
-import { MapPin, Home, CircleDollarSign } from 'lucide-react';
+import { MapPin, Home } from 'lucide-react';
 import Navbar from './Navbar';
+import SignUpButton from './SignUpButton';
 import houseImage from '../assets/house.png';
+import price from "../assets/price.svg";
 export default function Hero() {
   const [searchData, setSearchData] = useState({
     location: '',
@@ -29,9 +31,7 @@ export default function Hero() {
             Explore our curated selection of exquisite properties meticulously
             tailored to your unique dream home vision
           </p>
-          <button className="bg-[#2B1B12] text-white px-11 py-3.5 rounded-lg text-sm font-semibold hover:bg-[#452e20] transition cursor-pointer shadow-sm">
-            Sign up
-          </button>
+         <SignUpButton size='md' style='forHead' color='forHead'/>
         </div>
 
         {/* Right House Image Column */}
@@ -83,16 +83,11 @@ export default function Hero() {
               onChange={(e) => setSearchData({ ...searchData, priceRange: e.target.value })}
               className="bg-transparent outline-none w-full text-sm font-semibold text-[#2B1B12] placeholder-[#695346]"
             />
-            <CircleDollarSign className="w-5 h-5 text-[#4F3527] shrink-0 ml-2" />
+            <img src={price} alt="Price Range" className="w-5 h-5 text-[#4F3527] shrink-0 ml-2" />
           </div>
 
           {/* Button */}
-          <button
-            type="submit"
-            className="w-full md:w-auto bg-[#2B1B12] text-white px-10 py-3.5 rounded-lg text-sm font-semibold hover:bg-[#452e20] transition whitespace-nowrap cursor-pointer"
-          >
-            Sign up
-          </button>
+         <SignUpButton size='lg' style='forResidence' color='forResidence'/>
         </form>
       </div>
     </div>
